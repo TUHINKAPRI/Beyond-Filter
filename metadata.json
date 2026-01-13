@@ -1,0 +1,8 @@
+
+{
+  "name": "Beyond Filter Media - Storytelling Studio",
+  "description": "Beyond Filter Media is a storytelling studio building long-term brand narratives for founders, brands, and select creators shaping the future.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
