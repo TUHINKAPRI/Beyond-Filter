@@ -26,10 +26,11 @@ const MouseFollower: React.FC = () => {
       gsap.to(ringRef.current, {
         x: clientX,
         y: clientY,
-        scale: isHovering ? 4 : 1,
+        scale: isHovering ? 2 : 1,
         borderColor: isHovering ? 'rgba(0, 210, 255, 0.6)' : 'rgba(255, 255, 255, 0.2)',
         borderWidth: isHovering ? '1px' : '1.5px',
-        duration: 0.5,
+        // backgroundColor: isHovering ? 'rgba(0, 210, 255, 0.1)' : 'transparent',
+        duration: 0.4,
         ease: 'power2.out'
       });
 

@@ -1,10 +1,10 @@
 
 import React from 'react';
 import { Instagram, Twitter, Mail, ArrowUpRight } from 'lucide-react';
-
+// bg-[#050505]
 const Footer: React.FC = () => {
   return (
-    <footer id="contact" className="bg-[#050505] border-t border-white/5">
+    <footer id="contact" className=" border-t border-white/5">
       {/* Final CTA Section */}
       <section className="section-padding text-center border-b border-white/5">
         <div className="max-w-4xl mx-auto">
